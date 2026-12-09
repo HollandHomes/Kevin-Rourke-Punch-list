@@ -1,17 +1,212 @@
-<!-- ... existing code ... -->
-                    <div class="border-2 border-dashed border-slate-300 rounded-xl bg-slate-50 p-1">
-                        <canvas id="signature-pad" class="signature-canvas w-full h-28 rounded-lg bg-slate-50"></canvas>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repair Proposal - 1135 Tobe Stalcup Rd</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .signature-canvas {
+            touch-action: none;
+            cursor: crosshair;
+            display: block;
+        }
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                padding: 0 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-container {
+                box-shadow: none !important;
+                border: none !important;
+                max-width: 100% !important;
+                margin: 0 !important;
+                border-radius: 0 !important;
+            }
+            .avoid-break {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 p-3 sm:p-8 antialiased">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden border border-slate-200 print-container">
+
+        <!-- Header -->
+        <header class="bg-slate-900 text-white p-6 sm:p-8 print:bg-white print:text-slate-900 print:border-b-2 print:border-slate-900">
+            <div class="flex flex-col sm:flex-row justify-between items-start gap-6">
+                <div>
+                    <h1 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-wider">Holland Family</h1>
+                    <h2 class="text-lg sm:text-xl font-light text-slate-300 print:text-slate-600">Home Services, Inc.</h2>
+                    <div class="mt-4 text-xs sm:text-sm text-slate-400 print:text-slate-600 space-y-0.5">
+                        <p>70 Copperhead Trail, Murphy, NC 28906</p>
+                        <p>828-541-2442 &bull; TheHollandSeven@gmail.com</p>
                     </div>
-                    <div class="text-[11px] text-slate-400 mt-1 no-print">Sign using mouse, stylus, or touchscreen finger.</div>
-<!-- ... existing code ... -->
-                    <div class="space-y-2 border-l-2 border-blue-500 pl-3">
+                </div>
+                <div class="sm:text-right w-full sm:w-auto">
+                    <span class="inline-block bg-blue-600 text-white text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-2 print:border print:border-slate-800 print:text-slate-900 print:bg-transparent">
+                        Project Proposal
+                    </span>
+                    <p class="text-slate-300 print:text-slate-600 text-sm">Date: November 11, 2026</p>
+                    <div class="mt-3 bg-slate-800 p-4 rounded-xl text-left border border-slate-700 print:bg-slate-50 print:border-slate-300 print:text-slate-900">
+                        <p class="text-[11px] uppercase tracking-wider text-slate-400 print:text-slate-500 font-semibold mb-1">Prepared For:</p>
+                        <p class="font-bold text-white print:text-slate-900 text-base">Kevin Rourke</p>
+                        <p class="text-xs sm:text-sm text-slate-300 print:text-slate-700 mt-0.5">1135 Tobe Stalcup Road, Murphy, NC 28906</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Project Overview -->
+        <section class="p-6 sm:p-8 border-b border-slate-200">
+            <h3 class="text-base sm:text-lg font-bold text-slate-800 uppercase tracking-wide mb-2">Project Overview</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Completion of targeted interior and exterior home repairs at <strong>1135 Tobe Stalcup Road</strong> per the home inspection report. This scope covers crawl space ground vapor barrier installation, full-panel vinyl siding replacement, full-wall living room drywall skimming, retexturing, and two-coat repainting, and attic insulation reattachment.
+            </p>
+        </section>
+
+        <!-- 1. Scope of Work & Itemized Pricing -->
+        <section class="p-6 sm:p-8 border-b border-slate-200 bg-slate-50/70">
+            <h3 class="text-base sm:text-lg font-bold text-slate-800 uppercase tracking-wide mb-4">1. Scope of Work &amp; Pricing</h3>
+
+            <div class="overflow-x-auto bg-white rounded-xl border border-slate-200 shadow-sm">
+                <table class="w-full text-left text-sm">
+                    <thead>
+                        <tr class="bg-slate-100 border-b border-slate-200 text-slate-600 font-bold uppercase text-xs">
+                            <th class="py-3 px-4 w-1/4">Repair Area</th>
+                            <th class="py-3 px-4">Work Description &amp; Specifications</th>
+                            <th class="py-3 px-4 text-right w-28">Standard</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                        <!-- Item 1: Crawl Space -->
+                        <tr>
+                            <td class="py-4 px-4 align-top">
+                                <span class="font-bold text-slate-900 block">Crawl Space Vapor Barrier</span>
+                                <span class="text-xs text-blue-700 font-medium">Inspection Item 9.5</span>
+                            </td>
+                            <td class="py-4 px-4 text-slate-600 text-xs sm:text-sm leading-relaxed align-top">
+                                Supply and install 6 mil black vapor barrier over all the bare earth sections of the crawl space overlapping existing seams and new seams by 12 inches. Install anchors with ground landscape pins.
+                            </td>
+                            <td class="py-4 px-4 text-right font-semibold text-slate-900 align-top whitespace-nowrap">$485.00</td>
+                        </tr>
+
+                        <!-- Item 2: Vinyl Siding -->
+                        <tr>
+                            <td class="py-4 px-4 align-top">
+                                <span class="font-bold text-slate-900 block">Vinyl Siding Full Panel Replacement</span>
+                                <span class="text-xs text-blue-700 font-medium">Inspection Item 2.2</span>
+                            </td>
+                            <td class="py-4 px-4 text-slate-600 text-xs sm:text-sm leading-relaxed align-top">
+                                Unzip and remove damaged siding runs on the house and detached garage where holes are located and install full-length replacement vinyl siding panels. Re-secure the loose eave vinyl section at the carport entryway.
+                                <span class="block mt-1.5 text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5">
+                                    <strong>Disclaimer:</strong> No guarantee of exact color match or exact panel profile match due to weathering, sun fade, and manufacturer dye lots.
+                                </span>
+                            </td>
+                            <td class="py-4 px-4 text-right font-semibold text-slate-900 align-top whitespace-nowrap">$680.00</td>
+                        </tr>
+
+                        <!-- Item 3: Living Room Drywall -->
+                        <tr>
+                            <td class="py-4 px-4 align-top">
+                                <span class="font-bold text-slate-900 block">Living Room Wall Full Skim &amp; Repaint</span>
+                                <span class="text-xs text-blue-700 font-medium">Inspection Item 8.3</span>
+                            </td>
+                            <td class="py-4 px-4 text-slate-600 text-xs sm:text-sm leading-relaxed align-top">
+                                Scrape and prep the west living room wall, apply a full corner-to-corner skim coat across the entire wall plane, retexture the entire wall to eliminate visible patch transitions, prime with bonding primer, and apply two full finish coats of matched interior paint (2-day workflow for proper drying).
+                            </td>
+                            <td class="py-4 px-4 text-right font-semibold text-slate-900 align-top whitespace-nowrap">$890.00</td>
+                        </tr>
+
+                        <!-- Item 4: Attic Insulation -->
+                        <tr>
+                            <td class="py-4 px-4 align-top">
+                                <span class="font-bold text-slate-900 block">Attic Insulation Reattachment</span>
+                                <span class="text-xs text-blue-700 font-medium">Inspection Item 9.1</span>
+                            </td>
+                            <td class="py-4 px-4 text-slate-600 text-xs sm:text-sm leading-relaxed align-top">
+                                Access attic space and reattach loosened fiberglass insulation batts back into their proper framing cavities to close thermal gaps.
+                            </td>
+                            <td class="py-4 px-4 text-right font-semibold text-slate-900 align-top whitespace-nowrap">$150.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2. Investment Summary & Friends/Family Discount -->
+        <section class="p-6 sm:p-8 border-b border-slate-200 avoid-break">
+            <h3 class="text-base sm:text-lg font-bold text-slate-800 uppercase tracking-wide mb-4">2. Project Investment &amp; Payment Schedule</h3>
+
+            <div class="bg-slate-50 rounded-xl border border-slate-200 p-5 sm:p-6 space-y-3 text-sm">
+                <div class="flex justify-between text-slate-600">
+                    <span>Standard Project Subtotal (Labor &amp; Materials):</span>
+                    <span class="font-semibold text-slate-900">$2,205.00</span>
+                </div>
+                <div class="flex justify-between text-emerald-700 font-semibold">
+                    <span>Friends &amp; Family Gift Discount (20% Off):</span>
+                    <span>-$441.00</span>
+                </div>
+                <div class="flex justify-between items-center pt-2 border-t border-slate-200">
+                    <label class="inline-flex items-center cursor-pointer no-print">
+                        <input type="checkbox" id="cc-fee-checkbox" onchange="toggleCcFee()" class="h-4 w-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500">
+                        <span class="ml-2 text-xs sm:text-sm text-slate-600">Pay via Credit Card (Adds 4% Processing Fee)</span>
+                    </label>
+                    <span class="text-xs text-slate-500 hidden print:inline">Card Processing Fee (4% if applicable):</span>
+                    <span class="font-medium text-slate-700" id="summary-cc-fee">$0.00</span>
+                </div>
+                <div class="flex justify-between items-center pt-3 border-t-2 border-slate-300">
+                    <span class="text-base sm:text-lg font-extrabold text-slate-900 uppercase">Total Project Investment:</span>
+                    <span class="text-2xl sm:text-3xl font-extrabold text-blue-700" id="grand-total-display">$1,764.00</span>
+                </div>
+            </div>
+
+            <!-- 2-Stage Payment Schedule -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+                <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-4 sm:p-5">
+                    <p class="text-xs font-bold uppercase tracking-wider text-blue-800">1. Material &amp; Mobilization Deposit (30%)</p>
+                    <p class="text-2xl font-extrabold text-slate-900 mt-1" id="pay-deposit">$529.20</p>
+                    <p class="text-xs text-slate-600 mt-1">Due upon signing and scheduling start date.</p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 sm:p-5">
+                    <p class="text-xs font-bold uppercase tracking-wider text-slate-700">2. Remaining Balance at Completion (70%)</p>
+                    <p class="text-2xl font-extrabold text-slate-900 mt-1" id="pay-completion">$1,234.80</p>
+                    <p class="text-xs text-slate-600 mt-1">Due upon final walkthrough and completion of service.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Schedule & Terms -->
+        <section class="p-6 sm:p-8 border-b border-slate-200 bg-slate-50/70 avoid-break">
+            <h3 class="text-base sm:text-lg font-bold text-slate-800 uppercase tracking-wide mb-4">3. Schedule &amp; Project Terms</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+                <!-- Estimated Timeline -->
+                <div>
+                    <h4 class="font-bold text-slate-800 uppercase text-xs tracking-wider mb-2">Estimated 2-Day Workflow</h4>
+                    <div class="space-y-3 border-l-2 border-blue-600 pl-3.5">
                         <div>
-                            <span class="font-semibold text-slate-900">Day 1: Attic Insulation, Crawl Space, Full Panel Siding &amp; Wall Skim/Texture</span>
-                            <p class="text-slate-500 text-xs">Crawl attic space to reattach loosened insulation batts into framing cavities. Install crawl space 6-mil black poly vapor barrier with ground landscape pins. Secure loose eave siding and replace damaged vinyl panels with full-length runs. Scrape west living room wall, apply full corner-to-corner skim coat, and retexture entire wall plane.</p>
+                            <span class="font-semibold text-slate-900 block">Day 1: Attic, Crawl Space, Siding &amp; Wall Skim/Texture</span>
+                            <p class="text-slate-600 text-xs mt-0.5 leading-relaxed">
+                                Reattach loosened attic insulation batts. Install 6-mil black poly vapor barrier in crawl space with landscape pins. Secure loose eave vinyl and replace damaged vinyl siding runs with full panels. Scrape west living room wall, apply full corner-to-corner skim coat, and retexture entire wall plane.
+                            </p>
                         </div>
                         <div>
-                            <span class="font-semibold text-slate-900">Day 2: Drying, Priming &amp; Two-Coat Paint Finish</span>
-                            <p class="text-slate-500 text-xs">Allow proper drying of skim coat and texture, lightly sand as needed, apply full coat of bonding primer, and roll two full finish coats across the entire wall. Final cleanup and walkthrough.</p>
+                            <span class="font-semibold text-slate-900 block">Day 2: Drying, Priming &amp; Two-Coat Paint Finish</span>
+                            <p class="text-slate-600 text-xs mt-0.5 leading-relaxed">
+                                Allow overnight drying of skim coat and texture, lightly sand as needed, apply full coat of bonding primer, and roll two full finish coats across the entire wall. Final cleanup and walkthrough.
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -19,12 +214,12 @@
                 <!-- Terms & Scope Clarifications -->
                 <div>
                     <h4 class="font-bold text-slate-800 uppercase text-xs tracking-wider mb-2">Terms &amp; Exclusions</h4>
-                    <ul class="list-disc list-inside space-y-1 text-slate-600 text-xs leading-relaxed">
+                    <ul class="list-disc list-inside space-y-1.5 text-slate-600 text-xs leading-relaxed">
                         <li><strong>Siding Match Disclaimer:</strong> No guarantee of exact color match or exact panel profile match due to sun fade, weathering, age, and manufacturer dye lots.</li>
-                        <li><strong>Underlying Moisture:</strong> Drywall scope includes skimming, retexturing, priming, and painting the entire west wall. It assumes roof pipe boots or gutters (noted in report) have stopped introducing active water.</li>
+                        <li><strong>Underlying Moisture:</strong> Drywall scope includes skimming, retexturing, priming, and painting the entire west wall. It assumes roof pipe boots or gutters have stopped introducing active water.</li>
                         <li><strong>Paint Color Matching:</strong> Wall paint will be matched to existing living room shade as accurately as possible; slight sheen differences may occur between aged and fresh coatings.</li>
                         <li><strong>Hidden Structural Framing:</strong> Repairs assume existing framing is sound; rotted framing concealed behind siding or drywall is billed transparently at time &amp; materials.</li>
-                        <li><strong>Quote Validity:</strong> Pricing is locked for 30 calendar days from date of issue.</li>
+                        <li><strong>Quote Validity:</strong> Pricing is valid for 30 calendar days from date of issue.</li>
                     </ul>
                 </div>
             </div>
@@ -34,7 +229,7 @@
         <section class="p-6 sm:p-8 bg-white avoid-break">
             <h3 class="text-base sm:text-lg font-bold text-slate-800 uppercase tracking-wide mb-2">4. Acceptance &amp; Authorization</h3>
             <p class="text-xs sm:text-sm text-slate-600 mb-6">
-                By signing below, the client authorizes Holland Family Home Services, Inc. to perform the selected scope of work according to the pricing and terms outlined above.
+                By signing below, the client authorizes Holland Family Home Services, Inc. to perform the scope of work according to the pricing and terms outlined above.
             </p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-end">
@@ -47,9 +242,9 @@
                         </button>
                     </div>
                     <div class="border-2 border-dashed border-slate-300 rounded-xl bg-slate-50 p-1">
-                        <canvas id="signature-pad" class="signature-canvas w-full h-28 rounded-lg bg-slate-50"></canvas>
+                        <canvas id="signature-pad" class="signature-canvas w-full h-32 rounded-lg bg-slate-50"></canvas>
                     </div>
-                    <div class="text-[11px] text-slate-400 mt-1 no-print">Sign using mouse, stylus, or touchscreen finger.</div>
+                    <div class="text-[11px] text-slate-400 mt-1 no-print">Sign inside the box using mouse, stylus, or touchscreen finger.</div>
                 </div>
 
                 <!-- Client Printed Name & Date -->
@@ -90,7 +285,7 @@
                         <li><strong>Send Back to Us:</strong> Attach the saved PDF and email it to <a href="mailto:TheHollandSeven@gmail.com" class="font-semibold text-blue-700 underline">TheHollandSeven@gmail.com</a> or text the file/screenshot directly to <a href="tel:8285412442" class="font-semibold text-blue-700 underline">828-541-2442</a>.</li>
                     </ol>
                     <div class="flex justify-center">
-                        <button onclick="window.print()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl shadow-md transition-all active:scale-95 text-sm sm:text-base">
+                        <button type="button" onclick="window.print()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl shadow-md transition-all active:scale-95 text-sm sm:text-base">
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
                             </svg>
@@ -103,7 +298,6 @@
 
     </div>
 
-    <!-- Master Application Logic -->
     <script>
         // ==========================================
         // PRICING CONFIGURATION
@@ -132,21 +326,18 @@
         }
 
         // ==========================================
-        // DIGITAL SIGNATURE PAD (Pointer Events + DPI)
+        // DIGITAL SIGNATURE PAD
         // ==========================================
         const sigCanvas = document.getElementById('signature-pad');
         const sigCtx = sigCanvas.getContext('2d');
         let isDrawing = false;
 
-        function setupSignatureCanvas() {
+        function initSignatureCanvas() {
             if (!sigCanvas) return;
             const rect = sigCanvas.getBoundingClientRect();
             if (rect.width === 0 || rect.height === 0) return;
 
-            // Preserve existing drawing on resize
-            const tempData = sigCanvas.toDataURL();
             const dpr = Math.max(window.devicePixelRatio || 1, 1);
-
             sigCanvas.width = Math.round(rect.width * dpr);
             sigCanvas.height = Math.round(rect.height * dpr);
             sigCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -155,43 +346,36 @@
             sigCtx.lineCap = 'round';
             sigCtx.lineJoin = 'round';
             sigCtx.strokeStyle = '#0f172a';
-
-            const img = new Image();
-            img.onload = function() {
-                sigCtx.drawImage(img, 0, 0, rect.width, rect.height);
-            };
-            img.src = tempData;
         }
 
-        function getCanvasCoords(e) {
+        function getPos(e) {
             const rect = sigCanvas.getBoundingClientRect();
-            const clientX = e.touches && e.touches.length > 0 ? e.touches[0].clientX : e.clientX;
-            const clientY = e.touches && e.touches.length > 0 ? e.touches[0].clientY : e.clientY;
+            const clientX = (e.touches && e.touches.length > 0) ? e.touches[0].clientX : e.clientX;
+            const clientY = (e.touches && e.touches.length > 0) ? e.touches[0].clientY : e.clientY;
             return {
                 x: clientX - rect.left,
                 y: clientY - rect.top
             };
         }
 
-        function startDraw(e) {
+        function startStroke(e) {
             isDrawing = true;
-            const pos = getCanvasCoords(e);
+            const pos = getPos(e);
             sigCtx.beginPath();
             sigCtx.moveTo(pos.x, pos.y);
-            // Draw an immediate dot for taps/clicks
             sigCtx.lineTo(pos.x + 0.1, pos.y + 0.1);
             sigCtx.stroke();
         }
 
-        function moveDraw(e) {
+        function moveStroke(e) {
             if (!isDrawing) return;
             if (e.cancelable) e.preventDefault();
-            const pos = getCanvasCoords(e);
+            const pos = getPos(e);
             sigCtx.lineTo(pos.x, pos.y);
             sigCtx.stroke();
         }
 
-        function endDraw() {
+        function endStroke() {
             if (!isDrawing) return;
             isDrawing = false;
             sigCtx.closePath();
@@ -203,30 +387,25 @@
             sigCtx.clearRect(0, 0, rect.width, rect.height);
         }
 
-        // Bind unified pointer events with mouse/touch fallback
-        if (window.PointerEvent) {
-            sigCanvas.addEventListener('pointerdown', (e) => {
-                sigCanvas.setPointerCapture(e.pointerId);
-                startDraw(e);
-            });
-            sigCanvas.addEventListener('pointermove', moveDraw);
-            sigCanvas.addEventListener('pointerup', endDraw);
-            sigCanvas.addEventListener('pointercancel', endDraw);
-        } else {
-            sigCanvas.addEventListener('mousedown', startDraw);
-            sigCanvas.addEventListener('mousemove', moveDraw);
-            window.addEventListener('mouseup', endDraw);
-            sigCanvas.addEventListener('touchstart', (e) => { e.preventDefault(); startDraw(e); }, { passive: false });
-            sigCanvas.addEventListener('touchmove', moveDraw, { passive: false });
-            sigCanvas.addEventListener('touchend', endDraw);
-        }
+        // Mouse events
+        sigCanvas.addEventListener('mousedown', startStroke);
+        sigCanvas.addEventListener('mousemove', moveStroke);
+        window.addEventListener('mouseup', endStroke);
 
-        window.addEventListener('resize', setupSignatureCanvas);
+        // Touch events
+        sigCanvas.addEventListener('touchstart', (e) => {
+            if (e.cancelable) e.preventDefault();
+            startStroke(e);
+        }, { passive: false });
+        sigCanvas.addEventListener('touchmove', moveStroke, { passive: false });
+        sigCanvas.addEventListener('touchend', endStroke);
 
-        window.addEventListener('load', () => {
-            setupSignatureCanvas();
+        // Initialize once layout is painted
+        window.addEventListener('DOMContentLoaded', () => {
+            initSignatureCanvas();
             toggleCcFee();
         });
+        window.addEventListener('load', initSignatureCanvas);
     </script>
 </body>
 </html>

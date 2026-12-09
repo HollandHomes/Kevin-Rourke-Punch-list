@@ -44,25 +44,6 @@
 </head>
 <body class="py-6 px-3 sm:px-6 md:py-10">
 
-    <!-- Action Bar (Sticky Top - Hidden in Print) -->
-    <div class="max-w-4xl mx-auto mb-6 flex flex-wrap items-center justify-between gap-4 bg-white p-4 rounded-xl shadow-md border border-slate-200 no-print">
-        <div class="flex items-center space-x-3">
-            <span class="inline-flex h-3 w-3 relative">
-                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
-            </span>
-            <span class="text-sm font-semibold text-slate-700">Interactive Proposal Ready for Review</span>
-        </div>
-        <div class="flex items-center gap-3">
-            <button onclick="window.print()" class="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-900 text-white font-medium py-2 px-4 rounded-lg shadow transition-all active:scale-95 text-sm">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
-                </svg>
-                <span>Save as PDF / Print</span>
-            </button>
-        </div>
-    </div>
-
     <!-- Main Proposal Document Container -->
     <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden border border-slate-200 print:border-0 print:shadow-none">
 
@@ -388,16 +369,36 @@
                     <span class="font-bold text-slate-800">Company:</span> Holland Family Home Services, Inc.
                 </div>
                 <div>
-                    <span class="font-bold text-slate-800">Coverage:</span> Fully Insured Business Liability Coverage
+                    <span class="font-bold text-slate-800">Location:</span> Murphy, NC
+                </div>
+            </div>
+
+            <!-- Print & Return Paperwork Section (Hidden in Print) -->
+            <div class="mt-8 pt-6 border-t-2 border-dashed border-slate-200 no-print">
+                <div class="bg-blue-50/80 border border-blue-200 rounded-xl p-5 sm:p-6">
+                    <h4 class="font-bold text-slate-900 text-sm uppercase tracking-wider mb-3 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                        </svg>
+                        How to Save &amp; Return Your Signed Proposal
+                    </h4>
+                    <ol class="list-decimal list-inside space-y-2 text-xs sm:text-sm text-slate-700 mb-5">
+                        <li><strong>Sign Above:</strong> Draw your signature in the box above and verify your printed name and date.</li>
+                        <li><strong>Save as PDF:</strong> Click the <strong>Save Signed Proposal as PDF / Print</strong> button below, then choose <strong>"Save as PDF"</strong> (or "Microsoft Print to PDF") as your printer/destination.</li>
+                        <li><strong>Send Back to Us:</strong> Attach the saved PDF and email it to <a href="mailto:TheHollandSeven@gmail.com" class="font-semibold text-blue-700 underline">TheHollandSeven@gmail.com</a> or text the file/screenshot directly to <a href="tel:8285412442" class="font-semibold text-blue-700 underline">828-541-2442</a>.</li>
+                    </ol>
+                    <div class="flex justify-center">
+                        <button onclick="window.print()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl shadow-md transition-all active:scale-95 text-sm sm:text-base">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                            </svg>
+                            <span>Save Signed Proposal as PDF / Print</span>
+                        </button>
+                    </div>
                 </div>
             </div>
         </section>
 
-    </div>
-
-    <!-- Instructions Banner (Bottom - Hidden in Print) -->
-    <div class="max-w-4xl mx-auto mt-6 text-center text-xs text-slate-500 no-print">
-        Tip: To export as a clean PDF for Kevin, click <strong>Save as PDF / Print</strong> in the top bar and choose "Save as PDF" as the destination.
     </div>
 
     <!-- Master Application Logic -->
